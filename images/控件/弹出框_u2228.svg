@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="190px" height="51px" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter x="211px" y="9949px" width="190px" height="51px" filterUnits="userSpaceOnUse" id="filter18">
+      <feOffset dx="1" dy="1" in="SourceAlpha" result="shadowOffsetInner" />
+      <feGaussianBlur stdDeviation="2.5" in="shadowOffsetInner" result="shadowGaussian" />
+      <feComposite in2="shadowGaussian" operator="atop" in="SourceAlpha" result="shadowComposite" />
+      <feColorMatrix type="matrix" values="0 0 0 0 0.525490196078431  0 0 0 0 0.525490196078431  0 0 0 0 0.525490196078431  0 0 0 0.349019607843137 0  " in="shadowComposite" />
+    </filter>
+    <g id="widget19">
+      <path d="M 215 9987.73252853741  C 215 9987.73252853741  215 9959  215 9959  C 215 9955.68629150102  217.686291501015 9953  221 9953  C 221 9953  385 9953  385 9953  C 388.313708498985 9953  391 9955.68629150102  391 9959  C 391 9959  391 9963.3632916929  391 9963.3632916929  C 391 9963.3632916929  394.51 9972  394.51 9972  C 394.51 9972  391 9983.3632916929  391 9983.3632916929  C 391 9983.3632916929  391 9987.73252853741  391 9987.73252853741  C 391 9991.04623703639  388.313708498985 9993.73252853741  385 9993.73252853741  C 385 9993.73252853741  221 9993.73252853741  221 9993.73252853741  C 217.686291501015 9993.73252853741  215 9991.04623703639  215 9987.73252853741  Z " fill-rule="nonzero" fill="#515151" stroke="none" />
+    </g>
+  </defs>
+  <g transform="matrix(1 0 0 1 -211 -9949 )">
+    <use xlink:href="#widget19" filter="url(#filter18)" />
+    <use xlink:href="#widget19" />
+  </g>
+</svg>
